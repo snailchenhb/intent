@@ -55,47 +55,13 @@ Example prompts:
 
 There are two simple ways to run Intent on Windows.
 
-### Option 1: Run from a local build
-
-1. Open a terminal in `E:\work\AI\chromium\src`.
-2. Build Chrome from your output directory, for example:
-
-```bat
-autoninja -C out\debug chrome
-```
-
-3. Launch the built browser:
-
-```bat
-out\debug\chrome.exe
-```
-
-4. In the browser, open:
-
-```text
-chrome://ai-assistant
-```
-
-This opens the main Intent WebUI.
-
-### Option 2: Export and run a minimal Intent bundle
-
-If you want a smaller runnable package for local release testing, use the export script:
-
-1. Open a terminal in `E:\work\AI\chromium\src`.
-2. Export the runtime bundle:
-
-```bat
-tools\intent\export_minimal_runtime.bat --build-dir out\debug --output-dir release\intent
-```
-
-3. Launch the exported bundle:
+1. Launch the exported bundle:
 
 ```bat
 release\intent\launch_intent.bat
 ```
 
-4. After the browser starts, open:
+2. After the browser starts, open:
 
 ```text
 chrome://ai-assistant
@@ -107,11 +73,11 @@ The exported bundle is written to `release\intent` by default.
 
 ### Screenshot 1: Intent Main Interface
 
-![Intent main interface](../../../../微信图片_20260327230705_104_66.png)
+![Intent main interface](./image/ScreenShot_2026-04-07_092136_059)
 
 ### Screenshot 2: Intent Interface Detail
 
-![Intent interface detail](../../../../微信图片_20260327230705_104_66.png)
+![Intent interface detail](./image/ScreenShot_2026-04-07_092241_230.png)
 
 ## Who It Is For
 
