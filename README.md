@@ -1,93 +1,93 @@
 # Intent
 
-> Build a truly personal assistant inside the browser.
+> 在浏览器里，打造一个真正属于用户自己的私人助手。
 
-Intent is Open Browser's product surface for an AI assistant. It is not just a chat box added to a browser. The goal is to turn the browser from a tool for opening web pages into an assistant that understands your intent and helps you get things done.
+Intent 是 Open Browser 面向 AI 助手方向的产品形态。它不是简单地在浏览器里加一个聊天框，而是希望把浏览器从“打开网页的工具”变成“理解你的意图、帮助你完成任务的助手”。
 
-It focuses on what the user is actually trying to accomplish, and aims to make asking, understanding pages, continuing context, and getting results feel more natural, quieter, and more trustworthy.
+它关注的是用户真正想完成什么，并努力让提问、理解页面、延续上下文和获得结果这件事变得更自然、更安静、更可信。
 
-## Why Intent Exists
+## 为什么要做 Intent
 
-We do not want to build just another AI that answers questions.
+我们不想只做另一个“会回答问题”的 AI。
 
-Intent starts from a simple belief: in a browser, people usually do not want to visit a URL for its own sake. They want to complete something.
+Intent 的出发点很简单：在浏览器里，用户真正想做的，往往不是访问某个 URL 本身，而是完成一件事情。
 
-For example:
+比如：
 
-- Quickly understand the current page
-- Ask follow-up questions based on what they are already viewing
-- Turn information into a conclusion, summary, or next action
-- Keep context across interactions instead of starting over every time
+- 快速看懂当前页面
+- 基于正在浏览的内容继续追问
+- 把信息整理成结论、摘要或下一步行动
+- 让上下文自然延续，而不是每次都从头开始
 
-That is why Intent is centered on intent itself instead of exposing users to complex UI and technical details. It is designed around natural input, page understanding, continuous conversation, visible progress, and a lightweight interface.
+因此，Intent 以“意图”本身为中心，而不是把复杂界面和技术细节直接暴露给用户。它围绕自然输入、页面理解、连续对话、可见进度和轻量界面来设计体验。
 
-## Core Capabilities
+## 核心能力
 
-Intent is built around these core experiences:
+Intent 围绕这些核心体验展开：
 
-- In-browser conversation: ask questions and start tasks directly inside the browser without breaking your browsing flow.
-- Page understanding: answer, summarize, and assist based on the page you are currently viewing rather than chatting without context.
-- Continuous sessions: keep conversation context so it is easy to continue, revisit, and build on previous interactions.
-- Visible progress: show concise process updates while the assistant is working, helping users understand what is happening.
-- Practical assistance around the current page: extract information, support reading, and help connect page-level tasks.
-- Skills and personalization entry points: allow capabilities and personal usage patterns to grow over time.
+- 浏览器内对话：直接在浏览器中发起问题和任务，不打断当前浏览流程。
+- 页面理解：结合你当前正在浏览的页面进行回答、总结和辅助判断，而不是脱离上下文地单独聊天。
+- 连续会话：保留对话上下文，方便继续追问、回看和衔接之前的内容。
+- 可见进度：在助手处理过程中展示简洁的过程信息，帮助用户理解当前发生了什么。
+- 围绕当前页面的实用辅助：提取信息、辅助阅读，并衔接页面相关任务。
+- Skills 与个性化入口：让能力扩展和个人使用习惯能够持续沉淀。
 
-Intent is not about piling on features. It is about making the experience of a personal assistant in the browser feel natural and continuous.
+Intent 不是为了不断堆叠功能，而是为了让“浏览器里的私人助手”这件事更自然、更连续。
 
-## How To Use
+## 如何使用
 
-Using Intent is simple:
+使用 Intent 很直接：
 
-1. Open the Intent interface in the browser.
-2. Type what you want to accomplish, not just keywords.
-3. If you are browsing a page, Intent can use that page as context for your request.
-4. Review the response, then continue with follow-up questions, refinements, or next-step tasks.
-5. Use conversation history, progress display, and personalization entry points to build a continuous personal workflow over time.
+1. 在浏览器中打开 Intent 界面。
+2. 直接输入你想完成的事情，而不只是关键词。
+3. 如果你正在浏览某个页面，Intent 可以把当前页面作为你请求的上下文。
+4. 查看回复结果，并继续追问、细化要求或发起下一步任务。
+5. 结合历史会话、过程展示和个性化入口，逐步形成连续的个人工作流。
 
-Example prompts:
+示例提问：
 
-- "Summarize the key points of this page."
-- "Based on this page, give me a clearer action plan."
-- "Turn this page into a version I can send to a teammate."
-- "Continue from the previous discussion and expand on the risks and recommendations."
+- “帮我总结这个页面的重点。”
+- “基于这个页面，给我一个更清晰的行动计划。”
+- “把这页内容整理成适合发给同事的版本。”
+- “继续刚才的话题，再展开一下风险和建议。”
 
-## How To Run Intent
+## 如何运行 Intent
 
-There are two simple ways to run Intent on Windows.
+在 Windows 上运行 Intent，可以使用下面这种简单方式：
 
-1. Launch the exported bundle:
+1. 启动导出的运行包：
 
 ```bat
 release\intent\launch_intent.bat
 ```
 
-2. After the browser starts, open:
+2. 浏览器启动后，打开：
 
 ```text
 chrome://ai-assistant
 ```
 
-The exported bundle is written to `release\intent` by default.
+默认情况下，导出的运行包位于 `release\intent`。
 
-## Interface Preview
+## 界面预览
 
-### Screenshot 1: Intent Main Interface
+### 截图 1：Intent 主界面
 
-![Intent main interface](./image/ScreenShot_2026-04-07_092136_059)
+![Intent 主界面](./image/ScreenShot_2026-04-07_092136_059.png)
 
-### Screenshot 2: Intent Interface Detail
+### 截图 2：Intent 界面细节
 
-![Intent interface detail](./image/ScreenShot_2026-04-07_092241_230.png)
+![Intent 界面细节](./image/ScreenShot_2026-04-07_092241_230.png)
 
-## Who It Is For
+## 适合谁使用
 
-Intent is a good fit for people who:
+Intent 适合这些用户：
 
-- Want a browser that understands the task at hand, not just opens pages
-- Often browse, ask questions, and organize information at the same time
-- Want continuity in conversations without having to repeat context
-- Care about a quieter, more trustworthy personal assistant experience
+- 希望浏览器理解当前任务，而不只是打开网页的人
+- 经常一边浏览、一边提问、一边整理信息的人
+- 希望对话具有连续性，不想反复重复上下文的人
+- 期待更安静、更可信的私人助手体验的人
 
-## Summary
+## 总结
 
-Intent aims to evolve the browser from an entry point to information into an entry point to a personal assistant. It emphasizes intent-first interaction, continuous context, quiet UI, and user trust, so people can think, understand, and act more naturally inside the browsing environment they already know.
+Intent 希望把浏览器从信息入口，进一步变成私人助手入口。它强调意图优先、上下文连续、克制的界面和用户信任，让人们能够在熟悉的浏览环境中，以更自然的方式完成思考、理解和行动。
